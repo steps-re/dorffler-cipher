@@ -23,7 +23,7 @@ from common import norm
 OUT = os.path.join(P.D, "cloze.jsonl")
 MODEL = "vertex/gemini-4-argon"
 ENV = dict(os.environ, PATH=os.path.expanduser("~/.local/bin") + ":" + os.environ["PATH"],
-           VERTEX_PROJECT_ID="ai-engineering-team-491520", VERTEX_LOCATION="us-central1")
+           VERTEX_PROJECT_ID="forge-steps-ventures", VERTEX_LOCATION="us-central1")
 THINK = ["-o", "thinking_budget", "4000"]
 MAXOUT = ["-o", "max_output_tokens", "16000"]  # 8000 thinking + answer overflowed the default cap (MAX_TOKENS, empty answer)
 CAP = 8
